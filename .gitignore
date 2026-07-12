@@ -1,0 +1,33 @@
+# ==========================================================
+# Unreal Engine — generated & build artefacts (never committed)
+# ==========================================================
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.sln.docstates
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+
+# Precompiled headers
+*.gch
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

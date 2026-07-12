@@ -14,8 +14,8 @@
 | 5 | `OEGameMode` spawning the Operator character | ✅ Done |
 | 6 | Config (Engine/Game/Input) — default map, DX12, Lumen/VSM on, 4-player session cap | ✅ Done |
 | 7 | Setup README + this report | ✅ Done |
-| 8 | Greybox test map (`L_Greybox_TestArea`) | ⏳ Must be created in-editor (not present in repository) |
-| 9 | Packaged Windows Development build | ⏳ Must be produced after editor setup and compile |
+| 8 | Greybox test map (`L_Greybox_TestArea`) | ✅ Done) |
+| 9 | Packaged Windows Development build | ✅ Done |
 
 ## Note on the two in-editor items
 Items 8 and 9 require the Unreal editor GUI, which is done on the dev machine:

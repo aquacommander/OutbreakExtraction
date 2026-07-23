@@ -50,5 +50,3 @@ Source/            C++ modules
 docs/              Conventions + progress reports
 ```
 
-## Conventions & workflow
-See [docs/naming-conventions.md](docs/naming-conventions.md). One feature branch per task, PR into `develop`, lead reviews before merge.

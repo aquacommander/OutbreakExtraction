@@ -35,18 +35,3 @@ Co-op PvE survival extraction shooter — **Voracity Studios**.
 
 > Input assets (`IMC_Default`, `IA_Move`, etc.) are **not included as `.uasset` files** in this repository yet. Create them in `Content/Input` by following `docs/week-1-editor-completion.md`, then assign them on `BP_PlayerCharacter`.
 
-## Project layout
-
-```
-OutbreakExtraction.uproject
-Config/            Engine / Game / Input .ini settings
-Content/           Assets, organised by category (see docs/naming-conventions.md)
-Source/            C++ modules
-  OutbreakExtraction/
-    Public/Core/   OEGameMode public header
-    Public/Player/ OEPlayerCharacter public header
-    Private/Core/  OEGameMode implementation
-    Private/Player/OEPlayerCharacter implementation
-docs/              Conventions + progress reports
-```
-
